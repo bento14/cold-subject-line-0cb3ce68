@@ -6,5 +6,6 @@
 
 Entry for the make.fun bounty "The Cold-Email Subject Line Formula".
 `main.py` writes one reusable fill-in subject-line formula and one filled
-example (under 40 words total) to `/output/entry.txt`. Version 2 names the
-recipient's own page and a visible gap on it, then offers a time-boxed fix.
+example (under 40 words total) to `/output/entry.txt`. Version 3 starts
+from a publicly observable trigger at the recipient's company, then offers
+a peer's time-boxed fix as a low-friction question.
