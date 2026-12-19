@@ -1,27 +1,28 @@
-"""Cold-email subject line formula entry, version 2.
+"""Cold-email subject line formula entry, version 3.
 
 Writes one reusable fill-in formula plus one filled example to
 /output/entry.txt. Under 40 words total; the example follows the
 formula slot for slot.
 
-Why this shape: the example must read like a subject a busy stranger
-would actually open, so it names the recipient's own page and a gap
-anyone can see on it, then offers a time-boxed fix. No percentage
-claim, because that is the classic spam signal. The word "still"
-does the quiet work: it proves a human looked at their page.
+Why this shape: version 2 asked the sender to audit a stranger's
+page and promise a two-minute fix, which most senders cannot
+actually deliver. Version 3 starts from a trigger anyone can see
+today on a careers page, then offers a peer's named asset with a
+time cost attached. The ask is sendable, the research is visible,
+and there is no percentage claim to trip a spam filter.
 
-Second pass: a semicolon almost never appears in a real subject
-line, so the punctuation now matches how people actually write
-one — comma after the name, em dash before the offer. Four slots
-(name, page, visible gap, time) keep it fillable for another
-recipient, another offer and another sender without rewriting.
+Second pass: six slots (name, trigger, company, peer, time, fix)
+were checked against the example one by one — Maya, 14 open SDR
+roles, Acme, Bolt, 9-min, ramp checklist — so a sender in another
+vertical swaps values without rewriting the sentence. The question
+mark carries the call to action; no extra verb is needed.
 """
 
 import os
 
 ENTRY = (
-    "Formula: [Name], your [page] still [visible gap] — [time] fix?\n"
-    "Example: Maya, your pricing page still hides annual plans — 2-min fix?\n"
+    "Formula: [Name], noticed [trigger] at [company] — want [peer]'s [time]-min [fix]?\n"
+    "Example: Maya, noticed 14 open SDR roles at Acme — want Bolt's 9-min ramp checklist?\n"
 )
 
 
